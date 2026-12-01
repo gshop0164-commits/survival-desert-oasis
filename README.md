@@ -1,7 +1,8 @@
 # 🏜️ Oasis Gurun — Desert Survival
 
-![rank](https://make.fun/badge/best-survival-game-20261130-2200/gshop0164-commits/survival-desert-oasis/rank.svg)
-![reward](https://make.fun/badge/best-survival-game-20261130-2200/gshop0164-commits/survival-desert-oasis/reward.svg)
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/gshop0164-commits/survival-desert-oasis/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/gshop0164-commits/survival-desert-oasis/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
 
 Survive three days in the desert. Gather cactus, dates and oasis water, build a tent, a well
 and torches, and outlast scorpions at night, sandstorms and the scorching midday heat.
