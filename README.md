@@ -1,7 +1,7 @@
 # 🏜️ Oasis Gurun — Desert Survival
 
-![rank](https://makefun.gg/badge/best-survival-game-20261130-2200/gshop0164-commits/survival-desert-oasis/rank.svg)
-![reward](https://makefun.gg/badge/best-survival-game-20261130-2200/gshop0164-commits/survival-desert-oasis/reward.svg)
+![rank](https://make.fun/badge/best-survival-game-20261130-2200/gshop0164-commits/survival-desert-oasis/rank.svg)
+![reward](https://make.fun/badge/best-survival-game-20261130-2200/gshop0164-commits/survival-desert-oasis/reward.svg)
 
 Survive three days in the desert. Gather cactus, dates and oasis water, build a tent, a well
 and torches, and outlast scorpions at night, sandstorms and the scorching midday heat.
